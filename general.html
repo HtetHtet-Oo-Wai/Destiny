@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Contact Page</title>
+		<link rel="stylesheet" href="general.css">
+		<link rel="shortcut icon" type="x-icon" href="image/destiny.png">
+		<style>
+			#back{
+				text-decoration: none;
+				font-size:20px;
+				color: orange;
+				padding: 20px 0px 30px 0px;
+				background-color: white;
+				margin-top:50px;
+				color:#0044FF;
+			}
+		</style>
+	</head>
+	<body style="text-align: center;font-family: sans-serif">
+		<div id="top">
+		<div id="first">
+		<div><img src="images/LogoMakr-3gd82u.png" width="60px" height="60px" style="margin:0px 10px 10px 0px;"><img src="images/LogoMakr-8hF8ly.png" width="230px"
+			height="60px"></div>
+		<div id="hi">Hi!How can we help you?</div>
+		<div id="great" onmouseover="mouseover()" onmouseout="mouseout()"> You can find out everything you want to know<br>
+		  about our great hotel</div>
+		<div id="browse">Browse by category</div>
+		<div id="explore">Explore our knowledge base and see everything we have to offer.</div>
+		<a href="cookies.html">
+			<input type="submit" value="General" id="general">
+		</a><br>
+		<a href="frequently.html">
+			<input type="submit" value="Frequently asked questions" id="frequently">
+		</a>
+		<div id="question">Still have questions?</div>
+		<div id="help">We are here to help you.</div>
+		<a href="helppart.html">
+		<input type="submit" value="Contact us" id="contact"></a>
+		</div>
+		</div>
+		<div><a href="#top" id="back">Back to top</a><br><br>
+			<a href="Home.html" style="text-decoration: none;font-size: larger;">Back To Main Home Page</a>
+		</div>
+		<script>
+			function mouseover(){
+			 	document.getElementById("great").style.color = "blue";
+			 }
+			 function mouseout(){
+			 	document.getElementById("great").style.color = "red";
+			 }
+		</script>
+
+	</body>
+</html>

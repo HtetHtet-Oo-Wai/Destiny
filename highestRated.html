@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <title>Review & Rating</title>
+        <link rel="stylesheet" href="rating.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+		<link rel="shortcut icon" type="x-icon" href="image/destiny.png">
+    </head>
+    <body>
+        <div id="top1">
+        	<div>
+		        <nav class="topnav">
+		            <div class="logo">
+		                <a href="#" ><img src="RR_image/Logo.png" width="45px"> Destiny</a>   
+		            </div>
+		            <div class="abc">
+			            <ul class="menu">
+			                <li><a href="Home.html">Home</a></li>
+			                <div class="dropdown">
+				                <li><a href="overview.html"><select class="dropbtn"><option>Overview<i class="fa fa-caret-down"></i></option></select></a></li>
+				                <div class="dropdown-content">
+				                    <ul>
+										<li><a href="Restaurant.html">Restaurant</a></li>
+										<li><a href="Bar.html">Bar</a></li>
+						                <li><a href="Swimmingpool.html">Swimming Pool</a></li>
+						                <li><a href="Services.html">Services</a></li>
+						            </ul>
+								</div>
+			               </div>
+			                <li><a href="BookingMain.html">Booking</a></li>
+			                <li><a href="reviewandrating.html">Review & Rating</a></li>
+			                <li><a href="general.html">Contact</a></li>
+			            </ul>
+		            </div>
+		            <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+		        </nav>	
+	        </div>
+	        
+	        <div class="view-table">
+	        	<table align="center">
+			        <caption text-align="center">
+					<div class="rating-head">4.6</div>
+					<div class="Rstar">
+						<i class="fas fa-star"></i>
+						<i class="fas fa-star"></i>
+						<i class="fas fa-star"></i>
+						<i class="fas fa-star"></i>
+						<i class="fas fa-star-half"></i>
+					</div>
+					<small>21,514 reviews</small>
+					</caption>
+				
+					<tr>
+						<td class="rating-label">Location</td>
+						<td class="rating-bar">
+							<div class="bar-container">
+								<div class="bar-1"></div>
+							</div>
+						</td>
+						<td>4.1</td>
+					</tr>
+					<tr>
+						<td class="rating-label">Cleanliness</td>
+						<td class="rating-bar">
+							<div class="bar-container">
+								<div class="bar-2"></div>
+							</div>
+						</td>
+						<td>4.9</td>
+					</tr>
+					<tr>
+						<td class="rating-label">Service</td>
+						<td class="rating-bar">
+							<div class="bar-container">
+								<div class="bar-3"></div>
+							</div>
+						</td>
+						<td>5.2</td>
+					</tr>
+					<tr>
+						<td class="rating-label">Price</td>
+						<td class="rating-bar">
+							<div class="bar-container">
+								<div class="bar-4"></div>
+							</div>
+						</td>
+						<td>4.3</td>
+					</tr>
+				</table>
+			</div>
+			
+			<div class="review-head">Reviews
+			<div class="choice-review">
+				<select onchange="location = this.value;">
+					<option value="ReviewAndRating.html">All reviews</option>
+					<option selected>Highest-rated</option>
+					<option value="lowestRated.html">Lowest-rated</option>
+				</select>
+			</div>
+		</div>
+		
+		<div class="wrapper">
+	    	<div class="box">
+	      		<i class="fas fa-quote-left quote"></i>
+	      		<p>They were extremely accommodating and allowed us to check in early at like 10am. We got to hotel super early and I didn’t wanna wait. So this was a big plus. The sevice was exceptional as well. Would definitely send a friend there.</p>
+	      		<div class="content">
+	        		<div class="info">
+	          			<div class="name">Kyung Soo</div>
+	          			<div class="job">Traveller | Cook</div>
+	          			<div class="stars">
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star-half"></i>
+	          			</div>
+	        		</div>
+	        		<div class="image">
+	          			<img src="RR_image/Kyungsoo.jpg" alt="kyungsoo">
+	        		</div>
+	      		</div>
+	    	</div>
+	    	
+	    	<div class="box">
+	      		<i class="fas fa-quote-left quote"></i>
+	      		<p>Hotel exceeded my expectations was spotless the staff was amazing and the most comfortable bed I have ever slept in.</p>
+	      		<div class="content">
+	        		<div class="info">
+	          			<div class="name">Yeonjun</div>
+	          			<div class="job">Rapper | TXT's Member</div>
+	          			<div class="stars">
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star-half"></i>
+	          			</div>
+	        		</div>
+	        		<div class="image">
+	          			<img src="RR_image/Yeonjun.jpg" alt="yeonjun">
+	        		</div>
+	      		</div>
+	    	</div>
+	    	
+	    	<div class="box">
+	      		<i class="fas fa-quote-left quote"></i>
+	      		<p>The hotel was wonderful. It was even better than expected. The price was amazing. There were great restaurants within walking distance. Would definitely stay there again.</p>
+	      		<div class="content">
+	        		<div class="info">
+	          			<div class="name">Park Chanyeol</div>
+	          			<div class="job">Producer</div>
+	          			<div class="stars">
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	          			</div>
+	        		</div>
+	        		<div class="image">
+	          			<img src="RR_image/Chanyeol.jpg" alt="chanyeol">
+	        		</div>
+	      		</div>
+	    	</div>
+	    	
+	    	<div class="box">
+	      		<i class="fas fa-quote-left quote"></i>
+	      		<p>Overall, I had a great experience with the Destiny; staff was incredibly helpful, and the amenities were great. The room was wonderful, clean, and perfect to celebrate a birthday weekend.</p>
+	      		<div class="content">
+	        		<div class="info">
+	          			<div class="name">Seon Woo</div>
+	          			<div class="job">Designer | Developer</div>
+	          			<div class="stars">
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star-half"></i>
+	            			<i class="far fa-star"></i>
+	          			</div>
+	        		</div>
+	        		<div class="image">
+	          			<img src="RR_image/Sunoo.jpg" alt="sunoo">
+	        		</div>
+	      		</div>
+	    	</div>
+	    	
+	    	<div class="box">
+	      		<i class="fas fa-quote-left quote"></i>
+	      		<p>Unlike some of the posts I’ve read in other places, I found the Destiny to be clean, inviting and downright classic! The staff was very friendly and consistently making sure I was comfortable. I will definitely stay there when I come back!</p>
+	      		<div class="content">
+	        		<div class="info">
+	          			<div class="name">Sunghoon</div>
+	          			<div class="job">Figure Skating Prince</div>
+	          			<div class="stars">
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="far fa-star"></i>
+	          			</div>
+	        		</div>
+	        		<div class="image">
+	          			<img src="RR_image/Sunghoon.jpg" alt="sunghoon">
+	        		</div>
+	      		</div>
+	    	</div>
+	    	
+	    	<div class="box">
+	      		<i class="fas fa-quote-left quote"></i>
+	      		<p>The best stay ever. The environment was pleasant and welcoming. Both check-in and check-out were professionally handled and easy.</p>
+	      		<div class="content">
+	        		<div class="info">
+	          			<div class="name">Lee Ji-eun</div>
+	          			<div class="job">Radio announcer</div>
+	          			<div class="stars">
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	            			<i class="fas fa-star"></i>
+	          			</div>
+	        		</div>
+	        		<div class="image">
+	          			<img src="RR_image/IU.jpg" alt="IU">
+	        		</div>
+	      		</div>
+	    	</div>
+	   </div>		    
+		    <div class="container">
+				<div class="post">
+					<div class="text">Thanks for rating us!</div>
+					<div class="edit">EDIT</div>
+				</div>
+				<div class="star-widget">
+					<h1 class="star-heading"> Rate Your Experience </h1>
+					
+					<input type="radio" name="rate" id="rate-5">
+					<label for="rate-5" class="fa fa-star"></label>
+					
+					<input type="radio" name="rate" id="rate-4">
+					<label for="rate-4" class="fa fa-star"></label>
+					
+					<input type="radio" name="rate" id="rate-3">
+					<label for="rate-3" class="fa fa-star"></label>
+					
+					<input type="radio" name="rate" id="rate-2">
+					<label for="rate-2" class="fa fa-star"></label>
+					
+					<input type="radio" name="rate" id="rate-1">
+					<label for="rate-1" class="fa fa-star"></label>
+					
+					<form action="#">
+						<header></header>
+						<div class="textarea">
+							<textarea cols="30" placeholder="Describe your experience..."></textarea>
+						</div>
+						<div class="btn">
+							<button type="submit">Post</button>
+						</div>
+					</form>
+				</div>
+			</div>
+        </div>
+		<div><a href="#top1" style="text-decoration: none;margin-left:70px; font-size: 35px;">Back to TOP</a></div>
+		<script>
+			const btn = document.querySelector("button");
+			const post = document.querySelector(".post");
+			const widget = document.querySelector(".star-widget");
+			const editBtn = document.querySelector(".edit");
+			btn.onclick = ()=>{
+				widget.style.display = "none";
+				post.style.display = "block";
+				editBtn.onclick = ()=>{
+					widget.style.display = "block";
+					post.style.display = "none";
+				}
+				return false;
+			}
+		</script>
+	</body>
+</html>

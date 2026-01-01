@@ -1,0 +1,88 @@
+<html>
+	<head>
+		<title>Booking</title>
+		<link rel="shortcut icon" type="x-icon" href="image/destiny.png">
+		<style>
+			label{font-weight: bold;font-family:Times;}
+			body{color:#F49A72;background-image: url("image1/SH_0017__DH_1103-HDR.jpg");background-repeat: no-repeat;background-size:1550px;}
+			form{filter: none;}
+			option,select{font-family: monospace;}
+			table{text-align:left;}
+			form{position:fixed;
+   top: 50%;
+   left: 30%;
+   -webkit-transform:translate(-50%,-50%);
+   -moz-transform:translate(-50%,-50%);
+   -ms-transform:translate(-50%,-50%);
+   -o-transform:translate(-50%,-50%);
+   transform:translate(-50%,-50%);
+   width: 400px;
+   height: 550px;
+   padding: 0px 40px;
+   background: rgb(0,0,0,0.6);}
+   .dd{ border: 1px solid white;
+   padding: 40px;
+    margin:100px 20px 0px 1000px;
+    height: 200px;background-color:white;}
+    #top a{
+		margin-bottom: 200px;
+	}
+    
+			
+			
+		</style>
+	</head>
+	<body>
+		<div class="dd">
+			<h1>Thank you for your booking.</h1>
+		    <h3>Have a Great Time!</h3>
+			
+		</div>
+		
+		<form>
+				<legend style="font-weight: bolder"><h1>Hotel Booking</h1></legend>
+			<label >Name<br>
+			
+		<input type="text"  id="name1" name="name1" placeholder="First Name" required="required" pattern="[A-Za-z ]+" maxlength="10"style="padding: 5px;" >
+		
+			<input type="text" id="name2" name="name2" placeholder="Last Name" required="required"pattern="[A-Za-z ]+" maxlength="10"style="padding: 5px;">
+			</label><br><br>
+			<label>E-mail<br>
+				<input type="email" id="email" name="email" placeholder="myname@example.com" required="required" maxlength="40" size="40" style="padding: 5px;">
+			</label><br><br>
+			<label>Phone Number<br>
+				<input type="tel" id="phone" name="phone" required="required" pattern="[0-9]{11}" style="padding: 5px;" />
+			</label><br><br>
+			<table>
+			<th><label>Number of Rooms<br>
+				<input type="number" min="1" max="100"required="required" size="15"/>
+			</label><br></th>
+			<th><label>Number of Guests<br>
+					<input type="number"name="number" id="number" min="1"  max="1000" required="required" size="15"/>
+			</label><br></th>
+		
+				
+					<tr align="left">
+				<td><label>Check-in Date  <br>                                                          
+					<input type="date" required="required"/>
+				</label><br></td>
+				<td><label>Check-out Date<br>
+					<input type="date" required="required" />
+				</label></td>
+				
+				</tr>
+				</table><br>
+				<label>Comments<br>
+				<textarea cols="40"rows="2" ></textarea>
+				</label><br><br>
+				<a href="Thankyou.html"><input type="submit" value="Send"></a>
+			    <input type="reset" value="Reset"style="margin-left: 100px;"/><br><br>
+				
+					
+		</form>
+		<br>
+		<div id="top">
+			<a href="home.html" style="font-size: larger;text-decoration: none;margin-left: 1050px;color: white;border:2px solid black;background-color: black;border-radius: 5px;">Back To Home</a>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,116 @@
+.main{background-image: url(image/Screenshot\ \(15\).png);background-size: cover;background-repeat: no-repeat;
+      height:1150px;width:100%;
+      display: flex;flex-direction: row;justify-content: center;
+      flex-wrap: wrap;
+       color: black;}
+.table{width: 30%;height: auto;
+display: flex;flex-direction: row;justify-content: center;align-items:center;flex-wrap:  wrap;margin-bottom: 250px;}
+.insideta{border: solid rebeccapurple; margin: 30px;padding: 10px;height: 300px;width: 100%;background-attachment: fixed;background-color:rgba(255, 255, 255, 0.2);;
+text-align: center;flex-wrap: wrap;border-radius: 16px;}
+.booking{width: 70%; height: auto;display: flex;
+flex-direction: column;text-align: center;flex-wrap: wrap;}
+.insideb{background: rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.3);width:90%; height: 155px;margin: 15px;margin-left: 60px;
+    display: flex;flex-direction: row; justify-content: space-between;align-items: center;flex-wrap: wrap;}
+.topnav{
+      background-color:antiquewhite;
+      overflow:hidden;
+      display:flex;
+      flex-direction: row;
+      justify-content: space-between;
+      border-radius: 4px;
+      padding:3px 0;
+      align-items:center;
+      margin: 0px;
+      
+  }
+  .logo{
+      margin-left: 15px;
+  }
+  .logo a{
+      text-decoration: none;
+      font-family:'Raleway','San-serif';
+      color:darkgoldenrod;
+      font-weight: 600;
+      font-size: larger;
+  }
+  .topnav .logo a:hover{
+      box-shadow: none;
+      color:darkgoldenrod;
+  }
+  ul li{
+      list-style-type: none;
+  }
+  ul li a{
+      text-decoration: none;
+      font-weight: bold;
+      color:black;
+      text-transform: capitalize;
+      font-family: 'Raleway';
+  }
+  .topnav .abc{
+      display:flex;
+      justify-content: space-between;
+  }
+  .topnav .menu li{
+      display:inline-block;
+      position:relative;
+      margin:5px 15px;
+  }
+  .topnav .icon{
+      display:none;
+  }
+  .dropdown{
+      float:left;
+      overflow:hidden;
+  }
+  .dropdown-content{
+      display:block;
+  }
+  .dropdown .dropbtn{
+      font-size:18px;
+      font-weight: bold;
+      text-transform: capitalize;
+      border:none;
+      outline:none;
+      color:red;
+      background-color: inherit;
+      font-family:'Raleway';
+  }
+  .dropdown-content{
+      display:none;
+      position:absolute;
+      min-width: 160px;
+     /* box-shadow:0px 8px 16px 0px brown;*/
+      z-index:1;
+      border-top-color: darkslategrey;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      
+  }
+  .dropdown-content a{
+      float:none;
+      color:black;
+      padding:12px 16px;
+      display:block;
+      text-align: left;
+  }
+  .topnav a:hover, .dropdown:hover .dropbtn{
+      color: brown;
+      border-radius: 0.5px;
+      box-shadow:0px 0px 5px darkslategrey;
+  }
+  .dropdown-content a:hover {
+      color:black;
+  }
+  .dropdown:hover .dropdown-content{
+      display:block;
+  }

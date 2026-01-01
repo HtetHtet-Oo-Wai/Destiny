@@ -1,0 +1,25 @@
+.main{background-image: url(image/Screenshot\ \(9\).png);background-size: cover;background-repeat: no-repeat;
+    height:1000px;width:100%;
+    display: flex;flex-direction: row;justify-content: center;
+    flex-wrap: wrap;
+     color:black;}
+.table{width: 30%;height: auto;
+display: flex;flex-direction: row;flex-wrap: wrap;margin-bottom: 250px;}
+.insideta{border: solid rebeccapurple; margin: 30px;padding: 10px;height: 300px;width: 100%;background-attachment: fixed;background-color:  rgba(255, 255, 255, 0.2);;
+text-align: center;flex-wrap: wrap;border-radius: 16px;}
+.booking{width: 70%; height: auto;display: flex;
+flex-direction: column;text-align: center;flex-wrap: wrap;}
+.insideb{background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);width:90%; height: 155px;margin: 15px;margin-left: 60px;
+display: flex;flex-direction: row; justify-content: space-between;align-items: center;flex-wrap: wrap;}
+@media screen(max-width:600px) {
+    .main{flex-direction:column;
+    flex-wrap: wrap;}
+    .table{flex-wrap: wrap;}
+    .booking{flex-wrap: wrap;width: 100%;}
+    
+}

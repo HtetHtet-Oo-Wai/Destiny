@@ -1,0 +1,21 @@
+form{position:fixed;
+   top: 50%;
+   left: 30%;
+   -webkit-transform:translate(-50%,-50%);
+   -moz-transform:translate(-50%,-50%);
+   -ms-transform:translate(-50%,-50%);
+   -o-transform:translate(-50%,-50%);
+   transform:translate(-50%,-50%);
+   width: 400px;
+   height: 550px;
+   padding: 0px 40px;
+   background: rgb(0,0,0,0.6);}
+   .dd{ border: 1px solid white;
+   padding: 40px;
+    margin:100px 20px 0px 1000px;
+    height: 100px;background-color:white;}
+    
+    
+    
+  
+
